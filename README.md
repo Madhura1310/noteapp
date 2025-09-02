@@ -1,0 +1,35 @@
+# Notes App (Next.js + Flask + MongoDB Cloud)
+ 
+This project has a **Next.js frontend** and a **Flask backend**.  
+MongoDB Atlas (cloud) is used for database 
+
+The features that this application consist of is user can register and login with there account and 
+they can create the new note and store . i have used JWT session tocken for froentend and backend to store the 
+login token and in backend to check whether the same user has login or not . and used next.js for frontend and backend 
+with python , flask . and to store the data i have used MongoDB cloud and i have  place that MONGO_URI in the docker compose yml
+file so access while building the docker image and also can add a note, edit the note and delete the note is acctually possible . 
+
+# Run the Project with Docker
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/your-username/notes-app.git
+   cd notes-app
+2. Update the .env file or edit docker-compose.yml with your MongoDB URI.
+3. docker-compose up --build
+4. Open in browser:
+ Frontend: http://localhost:3000
+ Backend API: http://localhost:5000
+
+
+# Without Docker
+If you don’t want Docker, you can run frontend and backend separately
+
+frontend (next.js)
+cd frontend
+npm install
+npm run dev
+
+backend (Flask)
+cd backend
+pip install -r requirements.txt
+python app.py
