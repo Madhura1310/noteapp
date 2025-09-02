@@ -1,0 +1,17 @@
+version: "3.9"
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:5000  # For API calls
+
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    environment:
+      - MONGO_URI=mongodb+srv://madhurar269_db_user:z2sSfS0fC0Rvfwty@cluster1.h840wms.mongodb.net/?retryWrites=true&w=majority&appName=Cluster1
