@@ -2,7 +2,7 @@
 FROM node:18-alpine AS builder
 
 # Step 2: Set working directory
-WORKDIR /app
+WORKDIR /run
 
 # Step 3: Copy package.json and install deps
 COPY package*.json ./
@@ -17,7 +17,7 @@ RUN npm run build
 # Step 6: Run with optimized image
 FROM node:18-alpine
 
-WORKDIR /app
+WORKDIR /run
 
 COPY --from=builder /app ./
 
