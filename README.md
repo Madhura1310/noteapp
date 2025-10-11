@@ -33,3 +33,6 @@ backend (Flask)
 cd backend
 pip install -r requirements.txt
 python app.py
+
+register page 
+![image alt] (https://github.com/Madhura1310/noteapp/blob/46d934fd851fcecae16299f71973c1d85d6fdf79/Screenshot%20(3).png)
