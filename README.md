@@ -36,3 +36,4 @@ python app.py
 
 register page 
 ![image alt](https://github.com/Madhura1310/noteapp/blob/46d934fd851fcecae16299f71973c1d85d6fdf79/Screenshot%20(3).png)
+![image alt](https://github.com/Madhura1310/noteapp/blob/afc504e741f36a433dc0fb1afde69e8f8bd9df04/Screenshot%20(2).png)
